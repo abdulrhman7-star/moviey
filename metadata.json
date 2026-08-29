@@ -1,0 +1,8 @@
+{
+  "name": "Remix streamyio",
+  "description": "Imported from GitHub: cartoon4you/streamyio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
