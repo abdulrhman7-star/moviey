@@ -8,7 +8,7 @@ export async function GET(request: Request) {
   const q = searchParams.get('q');
 
   if (!q) {
-    return NextResponse.json({ success: false, error: 'كلمة البحث مطلوبة' }, { status: 400 });
+    return NextResponse.json({ success: false, error: 'كـلمة البحث مطلوبة' }, { status: 400 });
   }
 
   try {
